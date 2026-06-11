@@ -1,0 +1,20 @@
+{
+  "name": "liubang-talent-orchestration",
+  "version": "1.0.0",
+  "description": "Adopt Liu Bang's borrowed-power thinking — see reality, decide with borrowed intelligence, achieve through people, move with momentum. Use when lacking a critical capability you can access through others.",
+  "author": "1998x-stack",
+  "license": "MIT",
+  "repository": "https://github.com/1998x-stack/liubang-talent-orchestration",
+  "keywords": ["strategy", "leadership", "talent-orchestration", "organizational-design", "turnaround", "competitive-strategy", "liu-bang", "borrowed-power"],
+  "category": "strategy",
+  "claude_plugin": {
+    "skills": [
+      {
+        "name": "liubang-talent-orchestration",
+        "path": "skills/liubang-talent-orchestration/SKILL.md",
+        "description": "Adopt Liu Bang's borrowed-power thinking — see reality, decide with borrowed intelligence, achieve through people, move with momentum.",
+        "routing": "Apply when building teams where you lack domain expertise, competing against stronger incumbents, turnaround/crisis survival, talent orchestration, or legitimacy building."
+      }
+    ]
+  }
+}
